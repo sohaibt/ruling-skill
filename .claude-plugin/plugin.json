@@ -1,0 +1,11 @@
+{
+  "name": "ruling",
+  "version": "1.0.0",
+  "description": "Live AI agent pricing, licenses, deprecation status, and side-by-side comparisons from Ruling.",
+  "author": {
+    "name": "Sohaib Thiab"
+  },
+  "homepage": "https://ruling.so",
+  "repository": "https://github.com/sohaibt/ruling-skill",
+  "license": "MIT"
+}
